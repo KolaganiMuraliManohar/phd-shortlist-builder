@@ -1,0 +1,46 @@
+{
+  "student_id": "std_106419",
+  "name": "Aarav Sharma",
+  "residency": "IN",
+  "target_countries": ["US", "GB", "CA"],
+  "target_intake": "Fall 2027",
+  "education_history": [
+    {
+      "degree": "Bachelor of Technology in Computer Science and Engineering",
+      "institution": "Indian Institute of Technology, Delhi",
+      "grade": "9.1/10",
+      "thesis_title": "Scalable Multi-Agent Reinforcement Learning for Autonomous Drone Swarms",
+      "graduation_year": 2025
+    }
+  ],
+  "skills": [
+    "Python",
+    "PyTorch",
+    "Reinforcement Learning",
+    "Multi-Agent Systems",
+    "ROS",
+    "Control Theory",
+    "Deep Learning"
+  ],
+  "projects": [
+    {
+      "name": "Multi-Agent Drone Swarm Coordination",
+      "description": "Developed a decentralized multi-agent reinforcement learning (MARL) framework using PyTorch and ROS to coordinate collision-free flight for 10+ drones."
+    }
+  ],
+  "publications": [
+    {
+      "title": "Decentralized Policy Gradients for Safe Multi-Agent Navigation",
+      "venue": "IEEE International Conference on Robotics and Automation (ICRA)",
+      "year": 2025,
+      "url": "https://arxiv.org/abs/2501.12345"
+    }
+  ],
+  "research_interests": [
+    "Multi-Agent Reinforcement Learning",
+    "Robot Learning and Autonomous Systems",
+    "Safe and Constrained Reinforcement Learning"
+  ],
+  "intro_call_summary": "Aarav is an outstanding B.Tech graduate from IIT Delhi with a strong publications record at ICRA. He wants to pursue a PhD focused on Multi-Agent Reinforcement Learning (MARL), safe control, and robotic systems. He is highly technical and looking for active labs in the US, UK, or Canada starting Fall 2027.",
+  "raw_resume_text": "AARAV SHARMA\nEmail: aarav.sharma@iitd.ac.in\nEducation:\n- B.Tech CSE, IIT Delhi (2021-2025). GPA: 9.1/10.\nPublications:\n- Aarav Sharma et al. 'Decentralized Policy Gradients for Safe Multi-Agent Navigation', ICRA 2025.\nSkills:\n- Programming: Python, C++, Bash.\n- ML/Robotics: PyTorch, ROS, Gazebo, OpenAI Gym.\nProjects:\n- Decentralized UAV navigation, Deep Q-Networks for traffic signal control."
+}

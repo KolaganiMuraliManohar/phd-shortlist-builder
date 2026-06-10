@@ -1,0 +1,1509 @@
+{
+  "student_id": "std_106419",
+  "name": "Aarav Sharma",
+  "target_intake": "Fall 2027",
+  "total_recommendations": 52,
+  "recommendations": [
+    {
+      "rank": 1,
+      "name": "Zhong Lin Wang",
+      "institution": "Georgia Institute of Technology",
+      "country": "US",
+      "contact_email": "zhong.wang@edu",
+      "research_focus": "Materials science, Physics, Composite material, Nanotechnology, Engineering",
+      "evidence": [
+        {
+          "title": "Machine\u2010Learning Assisted Electronic Skins Capable of Proprioception and Exteroception in Soft Robotics",
+          "year": 2023,
+          "url": "https://doi.org/10.1002/adma.202211385"
+        }
+      ],
+      "why_match": "Your work on multi-agent reinforcement learning aligns with Dr. Wang's soft robotics research, suggesting potential synergies in autonomous systems.",
+      "tier": "reach",
+      "linked_phd_programs_or_open_positions": [
+        {
+          "program_name": "PhD in Robotics & Engineering at Georgia Institute of Technology",
+          "link": "https:///search?q=phd+admissions+robotics+&+engineering"
+        }
+      ],
+      "metrics": {
+        "h_index": 321,
+        "works_count": 3896,
+        "relevance_score": 26803.5
+      }
+    },
+    {
+      "rank": 2,
+      "name": "Xuemin Shen",
+      "institution": "University of Waterloo",
+      "country": "CA",
+      "contact_email": "xuemin.shen@edu",
+      "research_focus": "Computer science, Computer network, Mathematics, Wireless, Telecommunications",
+      "evidence": [
+        {
+          "title": "Graph Neural Network Meets Multi-Agent Reinforcement Learning: Fundamentals, Applications, and Future Directions",
+          "year": 2024,
+          "url": "https://doi.org/10.1109/mwc.015.2300595"
+        }
+      ],
+      "why_match": "Your work on decentralized policy gradients aligns with Dr. Shen's recent focus on multi-agent reinforcement learning and graph neural networks.",
+      "tier": "reach",
+      "linked_phd_programs_or_open_positions": [
+        {
+          "program_name": "PhD in Robotics & Engineering at University of Waterloo",
+          "link": "https:///search?q=phd+admissions+robotics+&+engineering"
+        }
+      ],
+      "metrics": {
+        "h_index": 149,
+        "works_count": 2451,
+        "relevance_score": 6228.2
+      }
+    },
+    {
+      "rank": 3,
+      "name": "Victor C. M. Leung",
+      "institution": "University of British Columbia",
+      "country": "CA",
+      "contact_email": "victor.leung@edu",
+      "research_focus": "Computer science, Computer network, Wireless, Telecommunications, Mathematics",
+      "evidence": [
+        {
+          "title": "Cooperative Multi-Agent Reinforcement-Learning-Based Distributed Dynamic Spectrum Access in Cognitive Radio Networks",
+          "year": 2022,
+          "url": "https://doi.org/10.1109/jiot.2022.3168296"
+        }
+      ],
+      "why_match": "Your work on decentralized policy gradients aligns with Victor C. M. Leung's research on cooperative multi-agent systems.",
+      "tier": "reach",
+      "linked_phd_programs_or_open_positions": [
+        {
+          "program_name": "PhD in Robotics & Engineering at University of British Columbia",
+          "link": "https:///search?q=phd+admissions+robotics+&+engineering"
+        }
+      ],
+      "metrics": {
+        "h_index": 116,
+        "works_count": 2275,
+        "relevance_score": 4872.0
+      }
+    },
+    {
+      "rank": 4,
+      "name": "Nassir Navab",
+      "institution": "University of Maryland, Baltimore",
+      "country": "US",
+      "contact_email": "nassir.navab@edu",
+      "research_focus": "Medicine, Computer science, Computer vision, Artificial intelligence, Mathematics",
+      "evidence": [
+        {
+          "title": "Robotic ultrasound imaging: State-of-the-art and future perspectives",
+          "year": 2023,
+          "url": "https://doi.org/10.1016/j.media.2023.102878"
+        }
+      ],
+      "why_match": "Your work on decentralized policy gradients aligns with Dr. Navab's robotic ultrasound imaging, expanding your expertise to robotics and medical applications.",
+      "tier": "reach",
+      "linked_phd_programs_or_open_positions": [
+        {
+          "program_name": "PhD in Robotics & Engineering at University of Maryland, Baltimore",
+          "link": "https:///search?q=phd+admissions+robotics+&+engineering"
+        }
+      ],
+      "metrics": {
+        "h_index": 101,
+        "works_count": 2035,
+        "relevance_score": 4757.1
+      }
+    },
+    {
+      "rank": 5,
+      "name": "Yoshua Bengio",
+      "institution": "Mila - Quebec Artificial Intelligence Institute",
+      "country": "CA",
+      "contact_email": "yoshua.bengio@edu",
+      "research_focus": "Computer science, Artificial intelligence, Machine learning, Mathematics, Artificial neural network",
+      "evidence": [
+        {
+          "title": "Tackling Climate Change with Machine Learning",
+          "year": 2022,
+          "url": "https://doi.org/10.1145/3485128"
+        }
+      ],
+      "why_match": "Your work on decentralized policy gradients aligns with Dr. Yoshua Bengio's climate change research, suggesting potential interdisciplinary applications.",
+      "tier": "reach",
+      "linked_phd_programs_or_open_positions": [
+        {
+          "program_name": "PhD in Robotics & Engineering at Mila - Quebec Artificial Intelligence Institute",
+          "link": "https:///search?q=phd+admissions+robotics+&+engineering"
+        }
+      ],
+      "metrics": {
+        "h_index": 185,
+        "works_count": 1285,
+        "relevance_score": 4588.0
+      }
+    },
+    {
+      "rank": 6,
+      "name": "Gerbrand Ceder",
+      "institution": "Lawrence Berkeley National Laboratory",
+      "country": "US",
+      "contact_email": "gerbrand.ceder@edu",
+      "research_focus": "Chemistry, Materials science, Physics, Physical chemistry, Organic chemistry",
+      "evidence": [
+        {
+          "title": "An autonomous laboratory for the accelerated synthesis of inorganic materials",
+          "year": 2023,
+          "url": "https://doi.org/10.1038/s41586-023-06734-w"
+        }
+      ],
+      "why_match": "Your work on decentralized policy gradients aligns with Dr. Ceder's inorganic materials synthesis, suggesting potential interdisciplinary collaboration.",
+      "tier": "reach",
+      "linked_phd_programs_or_open_positions": [
+        {
+          "program_name": "PhD in Robotics & Engineering at Lawrence Berkeley National Laboratory",
+          "link": "https:///search?q=phd+admissions+robotics+&+engineering"
+        }
+      ],
+      "metrics": {
+        "h_index": 167,
+        "works_count": 1121,
+        "relevance_score": 3072.8
+      }
+    },
+    {
+      "rank": 7,
+      "name": "Mohammad Shahidehpour",
+      "institution": "Illinois Institute of Technology",
+      "country": "US",
+      "contact_email": "mohammad.shahidehpour@edu",
+      "research_focus": "Computer science, Power (physics), Engineering, Physics, Quantum mechanics",
+      "evidence": [
+        {
+          "title": "Distributed Training and Distributed Execution-Based Stackelberg Multi-Agent Reinforcement Learning for EV Charging Scheduling",
+          "year": 2023,
+          "url": "https://doi.org/10.1109/tsg.2023.3309528"
+        }
+      ],
+      "why_match": "Your work on decentralized policy gradients aligns with PI's distributed training and execution in multi-agent systems.",
+      "tier": "reach",
+      "linked_phd_programs_or_open_positions": [
+        {
+          "program_name": "PhD in Robotics & Engineering at Illinois Institute of Technology",
+          "link": "https:///search?q=phd+admissions+robotics+&+engineering"
+        }
+      ],
+      "metrics": {
+        "h_index": 134,
+        "works_count": 1116,
+        "relevance_score": 3001.6
+      }
+    },
+    {
+      "rank": 8,
+      "name": "Jie Wu",
+      "institution": "Temple University",
+      "country": "US",
+      "contact_email": "jie.wu@edu",
+      "research_focus": "Computer science, Mathematics, Computer network, Distributed computing, Operating system",
+      "evidence": [
+        {
+          "title": "Distributed Deep Multi-Agent Reinforcement Learning for Cooperative Edge Caching in Internet-of-Vehicles",
+          "year": 2023,
+          "url": "https://doi.org/10.1109/twc.2023.3272348"
+        },
+        {
+          "title": "Multi-Agent Reinforcement Learning Based File Caching Strategy in Mobile Edge Computing",
+          "year": 2023,
+          "url": "https://doi.org/10.1109/tnet.2023.3278032"
+        }
+      ],
+      "why_match": "Your work on decentralized policy gradients aligns with my recent edge caching research in multi-agent reinforcement learning.",
+      "tier": "reach",
+      "linked_phd_programs_or_open_positions": [
+        {
+          "program_name": "PhD in Robotics & Engineering at Temple University",
+          "link": "https:///search?q=phd+admissions+robotics+&+engineering"
+        }
+      ],
+      "metrics": {
+        "h_index": 79,
+        "works_count": 1619,
+        "relevance_score": 2599.1
+      }
+    },
+    {
+      "rank": 9,
+      "name": "Sergey Levine",
+      "institution": "Google (United States)",
+      "country": "US",
+      "contact_email": "sergey.levine@edu",
+      "research_focus": "Reinforcement learning, Computer science, Artificial intelligence, Machine learning, Mathematics",
+      "evidence": [
+        {
+          "title": "RT-1: Robotics Transformer for Real-World Control at Scale",
+          "year": 2023,
+          "url": "https://doi.org/10.15607/rss.2023.xix.025"
+        },
+        {
+          "title": "Learning Fine-Grained Bimanual Manipulation with Low-Cost Hardware",
+          "year": 2023,
+          "url": "https://doi.org/10.15607/rss.2023.xix.016"
+        },
+        {
+          "title": "Legged Robots that Keep on Learning: Fine-Tuning Locomotion Policies in the Real World",
+          "year": 2022,
+          "url": "https://doi.org/10.1109/icra46639.2022.9812166"
+        }
+      ],
+      "why_match": "Your work on decentralized policy gradients aligns with Sergey Levine's robotics transformer and fine-grained manipulation studies.",
+      "tier": "reach",
+      "linked_phd_programs_or_open_positions": [
+        {
+          "program_name": "PhD in Robotics & Engineering at Google (United States)",
+          "link": "https:///search?q=phd+admissions+robotics+&+engineering"
+        }
+      ],
+      "metrics": {
+        "h_index": 112,
+        "works_count": 874,
+        "relevance_score": 2531.2
+      }
+    },
+    {
+      "rank": 10,
+      "name": "Shiwen Mao",
+      "institution": "Auburn University",
+      "country": "US",
+      "contact_email": "shiwen.mao@edu",
+      "research_focus": "Computer science, Computer network, Artificial intelligence, Wireless, Telecommunications",
+      "evidence": [
+        {
+          "title": "Dynamic Routing for Integrated Satellite-Terrestrial Networks: A Constrained Multi-Agent Reinforcement Learning Approach",
+          "year": 2024,
+          "url": "https://doi.org/10.1109/jsac.2024.3365869"
+        }
+      ],
+      "why_match": "Your work on decentralized policy gradients aligns with Shiwen Mao's dynamic routing approach in multi-agent systems.",
+      "tier": "reach",
+      "linked_phd_programs_or_open_positions": [
+        {
+          "program_name": "PhD in Robotics & Engineering at Auburn University",
+          "link": "https:///search?q=phd+admissions+robotics+&+engineering"
+        }
+      ],
+      "metrics": {
+        "h_index": 74,
+        "works_count": 707,
+        "relevance_score": 1827.8
+      }
+    },
+    {
+      "rank": 11,
+      "name": "Andrew I. Cooper",
+      "institution": "University of Liverpool",
+      "country": "GB",
+      "contact_email": "andrew.cooper@edu",
+      "research_focus": "Chemistry, Materials science, Chemical engineering, Engineering, Organic chemistry",
+      "evidence": [
+        {
+          "title": "Autonomous mobile robots for exploratory synthetic chemistry",
+          "year": 2024,
+          "url": "https://doi.org/10.1038/s41586-024-08173-7"
+        }
+      ],
+      "why_match": "Your work on decentralized policy gradients aligns with Andrew I. Cooper's exploratory chemistry applications, suggesting potential synergies in autonomous systems.",
+      "tier": "reach",
+      "linked_phd_programs_or_open_positions": [
+        {
+          "program_name": "PhD in Robotics & Engineering at University of Liverpool",
+          "link": "https:///search?q=phd+admissions+robotics+&+engineering"
+        }
+      ],
+      "metrics": {
+        "h_index": 135,
+        "works_count": 833,
+        "relevance_score": 1822.5
+      }
+    },
+    {
+      "rank": 12,
+      "name": "Zaili Yang",
+      "institution": "Liverpool John Moores University",
+      "country": "GB",
+      "contact_email": "zaili.yang@edu",
+      "research_focus": "Computer science, Risk analysis (engineering), Artificial intelligence, Business, Engineering",
+      "evidence": [
+        {
+          "title": "COLERGs-constrained safe reinforcement learning for realising MASS's risk-informed collision avoidance decision making",
+          "year": 2024,
+          "url": "https://doi.org/10.1016/j.knosys.2024.112205"
+        }
+      ],
+      "why_match": "Student's thesis aligns with PI's work on constrained reinforcement learning for safe decision making in drone swarms.",
+      "tier": "reach",
+      "linked_phd_programs_or_open_positions": [
+        {
+          "program_name": "PhD in Robotics & Engineering at Liverpool John Moores University",
+          "link": "https:///search?q=phd+admissions+robotics+&+engineering"
+        }
+      ],
+      "metrics": {
+        "h_index": 72,
+        "works_count": 471,
+        "relevance_score": 1497.6
+      }
+    },
+    {
+      "rank": 13,
+      "name": "Goran \u0160trbac",
+      "institution": "Imperial College London",
+      "country": "GB",
+      "contact_email": "goran.trbac@edu",
+      "research_focus": "Computer science, Electrical engineering, Engineering, Physics, Quantum mechanics",
+      "evidence": [
+        {
+          "title": "Towards Microgrid Resilience Enhancement via Mobile Power Sources and Repair Crews: A Multi-Agent Reinforcement Learning Approach",
+          "year": 2023,
+          "url": "https://doi.org/10.1109/tpwrs.2023.3240479"
+        },
+        {
+          "title": "Hierarchical multi-agent reinforcement learning for repair crews dispatch control towards multi-energy microgrid resilience",
+          "year": 2023,
+          "url": "https://doi.org/10.1016/j.apenergy.2023.120826"
+        },
+        {
+          "title": "Multi-agent reinforcement learning for electric vehicle decarbonized routing and scheduling",
+          "year": 2023,
+          "url": "https://doi.org/10.1016/j.energy.2023.129335"
+        }
+      ],
+      "why_match": "Student's thesis aligns with PI's work on multi-agent reinforcement learning for resilient systems.",
+      "tier": "reach",
+      "linked_phd_programs_or_open_positions": [
+        {
+          "program_name": "PhD in Robotics & Engineering at Imperial College London",
+          "link": "https:///search?q=phd+admissions+robotics+&+engineering"
+        }
+      ],
+      "metrics": {
+        "h_index": 87,
+        "works_count": 825,
+        "relevance_score": 1409.4
+      }
+    },
+    {
+      "rank": 14,
+      "name": "Qi Zhang",
+      "institution": "Microsoft Research (United Kingdom)",
+      "country": "GB",
+      "contact_email": "qi.zhang@edu",
+      "research_focus": "Computer science, Mathematics, Computer network, Artificial intelligence, Engineering",
+      "evidence": [
+        {
+          "title": "A Multi-Agent Reinforcement Learning Approach for Efficient Client Selection in Federated Learning",
+          "year": 2022,
+          "url": "https://doi.org/10.1609/aaai.v36i8.20894"
+        }
+      ],
+      "why_match": "Your work aligns with Qi Zhang's recent focus on Multi-Agent Reinforcement Learning for efficient client selection in Federated Learning.",
+      "tier": "reach",
+      "linked_phd_programs_or_open_positions": [
+        {
+          "program_name": "PhD in Robotics & Engineering at Microsoft Research (United Kingdom)",
+          "link": "https:///search?q=phd+admissions+robotics+&+engineering"
+        }
+      ],
+      "metrics": {
+        "h_index": 53,
+        "works_count": 888,
+        "relevance_score": 1346.2
+      }
+    },
+    {
+      "rank": 15,
+      "name": "Peter Liu",
+      "institution": "Carleton University",
+      "country": "CA",
+      "contact_email": "peter.liu@edu",
+      "research_focus": "Medicine, Physics, Mathematics, Computer science, Artificial intelligence",
+      "evidence": [
+        {
+          "title": "A fully autonomous robotic ultrasound system for thyroid scanning",
+          "year": 2024,
+          "url": "https://doi.org/10.1038/s41467-024-48421-y"
+        }
+      ],
+      "why_match": "Your work on decentralized policy gradients aligns with Peter Liu's fully autonomous robotic ultrasound system, both leveraging advanced reinforcement learning techniques.",
+      "tier": "reach",
+      "linked_phd_programs_or_open_positions": [
+        {
+          "program_name": "PhD in Robotics & Engineering at Carleton University",
+          "link": "https:///search?q=phd+admissions+robotics+&+engineering"
+        }
+      ],
+      "metrics": {
+        "h_index": 81,
+        "works_count": 888,
+        "relevance_score": 1182.6
+      }
+    },
+    {
+      "rank": 16,
+      "name": "Chelsea Finn",
+      "institution": "Google (United States)",
+      "country": "US",
+      "contact_email": "chelsea.finn@edu",
+      "research_focus": "Reinforcement learning, Computer science, Artificial intelligence, Task (project management), Mac...",
+      "evidence": [
+        {
+          "title": "RT-1: Robotics Transformer for Real-World Control at Scale",
+          "year": 2023,
+          "url": "https://doi.org/10.15607/rss.2023.xix.025"
+        },
+        {
+          "title": "Learning Fine-Grained Bimanual Manipulation with Low-Cost Hardware",
+          "year": 2023,
+          "url": "https://doi.org/10.15607/rss.2023.xix.016"
+        }
+      ],
+      "why_match": "Your work on decentralized policy gradients aligns with RT-1's focus on scalable control for autonomous systems, a key area in your thesis and interests.",
+      "tier": "reach",
+      "linked_phd_programs_or_open_positions": [
+        {
+          "program_name": "PhD in Robotics & Engineering at Google (United States)",
+          "link": "https:///search?q=phd+admissions+robotics+&+engineering"
+        }
+      ],
+      "metrics": {
+        "h_index": 65,
+        "works_count": 410,
+        "relevance_score": 1079.0
+      }
+    },
+    {
+      "rank": 17,
+      "name": "Wei Gao",
+      "institution": "California Institute of Technology",
+      "country": "US",
+      "contact_email": "wei.gao@edu",
+      "research_focus": "Medicine, Materials science, Nanotechnology, Computer science, Engineering",
+      "evidence": [
+        {
+          "title": "All-printed soft human-machine interface for robotic physicochemical sensing",
+          "year": 2022,
+          "url": "https://doi.org/10.1126/scirobotics.abn0495"
+        }
+      ],
+      "why_match": "Your work on decentralized policy gradients aligns with my research on soft human-machine interfaces for robotic sensing.",
+      "tier": "reach",
+      "linked_phd_programs_or_open_positions": [
+        {
+          "program_name": "PhD in Robotics & Engineering at California Institute of Technology",
+          "link": "https:///search?q=phd+admissions+robotics+&+engineering"
+        }
+      ],
+      "metrics": {
+        "h_index": 102,
+        "works_count": 334,
+        "relevance_score": 999.6
+      }
+    },
+    {
+      "rank": 18,
+      "name": "Zheng Zhu",
+      "institution": "York University",
+      "country": "CA",
+      "contact_email": "zheng.zhu@edu",
+      "research_focus": "Mathematics, Computer science, Artificial intelligence, Physics, Engineering",
+      "evidence": [
+        {
+          "title": "Review of machine learning in robotic grasping control in space application",
+          "year": 2024,
+          "url": "https://doi.org/10.1016/j.actaastro.2024.04.012"
+        }
+      ],
+      "why_match": "Decentralized Policy Gradients aligns with your multi-agent reinforcement learning interests.",
+      "tier": "reach",
+      "linked_phd_programs_or_open_positions": [
+        {
+          "program_name": "PhD in Robotics & Engineering at York University",
+          "link": "https:///search?q=phd+admissions+robotics+&+engineering"
+        }
+      ],
+      "metrics": {
+        "h_index": 53,
+        "works_count": 513,
+        "relevance_score": 980.5
+      }
+    },
+    {
+      "rank": 19,
+      "name": "Quanyan Zhu",
+      "institution": "New York University",
+      "country": "US",
+      "contact_email": "quanyan.zhu@edu",
+      "research_focus": "Computer science, Computer security, Mathematics, Game theory, Artificial intelligence",
+      "evidence": [
+        {
+          "title": "Reinforcement Learning for feedback-enabled cyber resilience",
+          "year": 2022,
+          "url": "https://doi.org/10.1016/j.arcontrol.2022.01.001"
+        }
+      ],
+      "why_match": "Your work on decentralized policy gradients aligns with my recent focus on reinforcement learning for cyber resilience.",
+      "tier": "reach",
+      "linked_phd_programs_or_open_positions": [
+        {
+          "program_name": "PhD in Robotics & Engineering at New York University",
+          "link": "https:///search?q=phd+admissions+robotics+&+engineering"
+        }
+      ],
+      "metrics": {
+        "h_index": 51,
+        "works_count": 715,
+        "relevance_score": 902.7
+      }
+    },
+    {
+      "rank": 20,
+      "name": "Yue Wang",
+      "institution": "Clemson University",
+      "country": "US",
+      "contact_email": "yue.wang@edu",
+      "research_focus": "Computer science, Mathematics, Artificial intelligence, Engineering, Physics",
+      "evidence": [
+        {
+          "title": "Deep Multi-Agent Reinforcement Learning for Highway On-Ramp Merging in Mixed Traffic",
+          "year": 2023,
+          "url": "https://doi.org/10.1109/tits.2023.3285442"
+        }
+      ],
+      "why_match": "Your work on decentralized policy gradients aligns with my recent highway merging research.",
+      "tier": "reach",
+      "linked_phd_programs_or_open_positions": [
+        {
+          "program_name": "PhD in Robotics & Engineering at Clemson University",
+          "link": "https:///search?q=phd+admissions+robotics+&+engineering"
+        }
+      ],
+      "metrics": {
+        "h_index": 45,
+        "works_count": 788,
+        "relevance_score": 886.5
+      }
+    },
+    {
+      "rank": 21,
+      "name": "David A. Clifton",
+      "institution": "University of Oxford",
+      "country": "GB",
+      "contact_email": "david.clifton@edu",
+      "research_focus": "Medicine, Computer science, Artificial intelligence, Machine learning, Mathematics",
+      "evidence": [
+        {
+          "title": "Multimodal Learning With Transformers: A Survey",
+          "year": 2023,
+          "url": "https://doi.org/10.1109/tpami.2023.3275156"
+        }
+      ],
+      "why_match": "Your work on decentralized policy gradients aligns with my survey of multimodal learning, expanding the scope to multi-agent systems.",
+      "tier": "reach",
+      "linked_phd_programs_or_open_positions": [
+        {
+          "program_name": "PhD in Robotics & Engineering at University of Oxford",
+          "link": "https:///search?q=phd+admissions+robotics+&+engineering"
+        }
+      ],
+      "metrics": {
+        "h_index": 56,
+        "works_count": 450,
+        "relevance_score": 868.0
+      }
+    },
+    {
+      "rank": 22,
+      "name": "Alejandro Ribeiro",
+      "institution": "University of Pennsylvania",
+      "country": "US",
+      "contact_email": "alejandro.ribeiro@edu",
+      "research_focus": "Computer science, Mathematics, Mathematical optimization, Algorithm, Artificial intelligence",
+      "evidence": [
+        {
+          "title": "Safe Policies for Reinforcement Learning via Primal-Dual Methods",
+          "year": 2022,
+          "url": "https://doi.org/10.1109/tac.2022.3152724"
+        }
+      ],
+      "why_match": "Your work on decentralized policy gradients aligns with Alejandro Ribeiro's safe policies for reinforcement learning via primal-dual methods.",
+      "tier": "reach",
+      "linked_phd_programs_or_open_positions": [
+        {
+          "program_name": "PhD in Robotics & Engineering at University of Pennsylvania",
+          "link": "https:///search?q=phd+admissions+robotics+&+engineering"
+        }
+      ],
+      "metrics": {
+        "h_index": 60,
+        "works_count": 735,
+        "relevance_score": 816.0
+      }
+    },
+    {
+      "rank": 23,
+      "name": "Ufuk Topcu",
+      "institution": "The University of Texas at Austin",
+      "country": "US",
+      "contact_email": "ufuk.topcu@edu",
+      "research_focus": "Computer science, Mathematics, Mathematical optimization, Artificial intelligence, Algorithm",
+      "evidence": [
+        {
+          "title": "Safe Reinforcement Learning via Shielding under Partial Observability",
+          "year": 2023,
+          "url": "https://doi.org/10.1609/aaai.v37i12.26723"
+        }
+      ],
+      "why_match": "Student's thesis aligns with PI's work on Safe Reinforcement Learning via Shielding, expanding multi-agent systems.",
+      "tier": "reach",
+      "linked_phd_programs_or_open_positions": [
+        {
+          "program_name": "PhD in Robotics & Engineering at The University of Texas at Austin",
+          "link": "https:///search?q=phd+admissions+robotics+&+engineering"
+        }
+      ],
+      "metrics": {
+        "h_index": 47,
+        "works_count": 665,
+        "relevance_score": 808.4
+      }
+    },
+    {
+      "rank": 24,
+      "name": "Hongming Xu",
+      "institution": "University of Birmingham",
+      "country": "GB",
+      "contact_email": "hongming.xu@edu",
+      "research_focus": "Chemistry, Physics, Automotive engineering, Engineering, Organic chemistry",
+      "evidence": [
+        {
+          "title": "Multi-Agent Reinforcement Learning for Connected and Automated Vehicles Control: Recent Advancements and Future Prospects",
+          "year": 2025,
+          "url": "https://doi.org/10.1109/tase.2025.3574280"
+        },
+        {
+          "title": "Safe Deep Reinforcement Learning-Based Constrained Optimal Control Scheme for HEV Energy Management",
+          "year": 2023,
+          "url": "https://doi.org/10.1109/tte.2023.3240430"
+        }
+      ],
+      "why_match": "Your work on scalable multi-agent reinforcement learning aligns with Dr. Xu's recent focus on connected and automated vehicle control.",
+      "tier": "reach",
+      "linked_phd_programs_or_open_positions": [
+        {
+          "program_name": "PhD in Robotics & Engineering at University of Birmingham",
+          "link": "https:///search?q=phd+admissions+robotics+&+engineering"
+        }
+      ],
+      "metrics": {
+        "h_index": 61,
+        "works_count": 604,
+        "relevance_score": 786.9
+      }
+    },
+    {
+      "rank": 25,
+      "name": "Vipin Kumar",
+      "institution": "University of Minnesota System",
+      "country": "US",
+      "contact_email": "vipin.kumar@edu",
+      "research_focus": "Computer science, Biology, Machine learning, Artificial intelligence, Data mining",
+      "evidence": [
+        {
+          "title": "Integrating Scientific Knowledge with Machine Learning for Engineering and Environmental Systems",
+          "year": 2022,
+          "url": "https://doi.org/10.1145/3514228"
+        }
+      ],
+      "why_match": "Your work on decentralized policy gradients aligns with Vipin Kumar's integration of scientific knowledge in machine learning for engineering systems.",
+      "tier": "reach",
+      "linked_phd_programs_or_open_positions": [
+        {
+          "program_name": "PhD in Robotics & Engineering at University of Minnesota System",
+          "link": "https:///search?q=phd+admissions+robotics+&+engineering"
+        }
+      ],
+      "metrics": {
+        "h_index": 72,
+        "works_count": 545,
+        "relevance_score": 720.0
+      }
+    },
+    {
+      "rank": 26,
+      "name": "Jiayu Zhou",
+      "institution": "Michigan State University",
+      "country": "US",
+      "contact_email": "jiayu.zhou@edu",
+      "research_focus": "Biology, Computer science, Artificial intelligence, Machine learning, Mathematics",
+      "evidence": [
+        {
+          "title": "Transfer Learning in Deep Reinforcement Learning: A Survey",
+          "year": 2023,
+          "url": "https://doi.org/10.1109/tpami.2023.3292075"
+        }
+      ],
+      "why_match": "Decentralized Policy Gradients aligns with the student's work on Multi-Agent Reinforcement Learning.",
+      "tier": "reach",
+      "linked_phd_programs_or_open_positions": [
+        {
+          "program_name": "PhD in Robotics & Engineering at Michigan State University",
+          "link": "https:///search?q=phd+admissions+robotics+&+engineering"
+        }
+      ],
+      "metrics": {
+        "h_index": 45,
+        "works_count": 413,
+        "relevance_score": 706.5
+      }
+    },
+    {
+      "rank": 27,
+      "name": "Xuanhe Zhao",
+      "institution": "Massachusetts Institute of Technology",
+      "country": "US",
+      "contact_email": "xuanhe.zhao@edu",
+      "research_focus": "Materials science, Composite material, Nanotechnology, Computer science, Physics",
+      "evidence": [
+        {
+          "title": "Magnetic Soft Materials and Robots",
+          "year": 2022,
+          "url": "https://doi.org/10.1021/acs.chemrev.1c00481"
+        }
+      ],
+      "why_match": "Your work on multi-agent reinforcement learning aligns with my research in robot learning and autonomous systems.",
+      "tier": "reach",
+      "linked_phd_programs_or_open_positions": [
+        {
+          "program_name": "PhD in Robotics & Engineering at Massachusetts Institute of Technology",
+          "link": "https:///search?q=phd+admissions+robotics+&+engineering"
+        }
+      ],
+      "metrics": {
+        "h_index": 103,
+        "works_count": 319,
+        "relevance_score": 690.1
+      }
+    },
+    {
+      "rank": 28,
+      "name": "Andreas Holzinger",
+      "institution": "New Mexico State University",
+      "country": "US",
+      "contact_email": "andreas.holzinger@edu",
+      "research_focus": "Computer science, Artificial intelligence, Human\u2013computer interaction, Data science, World Wide Web",
+      "evidence": [
+        {
+          "title": "Human-in-the-Loop Reinforcement Learning: A Survey and Position on Requirements, Challenges, and Opportunities",
+          "year": 2024,
+          "url": "https://doi.org/10.1613/jair.1.15348"
+        }
+      ],
+      "why_match": "Your work on decentralized policy gradients aligns with Andreas Holzinger's survey of human-in-the-loop reinforcement learning, expanding your multi-agent research.",
+      "tier": "reach",
+      "linked_phd_programs_or_open_positions": [
+        {
+          "program_name": "PhD in Robotics & Engineering at New Mexico State University",
+          "link": "https:///search?q=phd+admissions+robotics+&+engineering"
+        }
+      ],
+      "metrics": {
+        "h_index": 80,
+        "works_count": 811,
+        "relevance_score": 688.0
+      }
+    },
+    {
+      "rank": 29,
+      "name": "Xiaowei Huang",
+      "institution": "University of Liverpool",
+      "country": "GB",
+      "contact_email": "xiaowei.huang@edu",
+      "research_focus": "Computer science, Artificial intelligence, Machine learning, Mathematics, Theoretical computer sc...",
+      "evidence": [
+        {
+          "title": "Reachability Verification Based Reliability Assessment for Deep Reinforcement Learning Controlled Robotics and Autonomous Systems",
+          "year": 2024,
+          "url": "https://doi.org/10.1109/lra.2024.3364471"
+        },
+        {
+          "title": "Dependability Analysis of Deep Reinforcement Learning based Robotics and Autonomous Systems through Probabilistic Model Checking",
+          "year": 2022,
+          "url": "https://doi.org/10.1109/iros47612.2022.9981794"
+        }
+      ],
+      "why_match": "Student's thesis aligns with PI's work on multi-agent reinforcement learning and autonomous systems, particularly in safe and constrained environments.",
+      "tier": "reach",
+      "linked_phd_programs_or_open_positions": [
+        {
+          "program_name": "PhD in Robotics & Engineering at University of Liverpool",
+          "link": "https:///search?q=phd+admissions+robotics+&+engineering"
+        }
+      ],
+      "metrics": {
+        "h_index": 35,
+        "works_count": 389,
+        "relevance_score": 630.0
+      }
+    },
+    {
+      "rank": 30,
+      "name": "Venkatasubramanian Viswanathan",
+      "institution": "Carnegie Mellon University",
+      "country": "US",
+      "contact_email": "venkatasubramanian.viswanathan@edu",
+      "research_focus": "Chemistry, Materials science, Electrode, Physics, Physical chemistry",
+      "evidence": [
+        {
+          "title": "Autonomous optimization of non-aqueous Li-ion battery electrolytes via robotic experimentation and machine learning coupling",
+          "year": 2022,
+          "url": "https://doi.org/10.1038/s41467-022-32938-1"
+        }
+      ],
+      "why_match": "Your work on decentralized policy gradients aligns with my recent research in autonomous optimization of battery electrolytes using machine learning.",
+      "tier": "reach",
+      "linked_phd_programs_or_open_positions": [
+        {
+          "program_name": "PhD in Robotics & Engineering at Carnegie Mellon University",
+          "link": "https:///search?q=phd+admissions+robotics+&+engineering"
+        }
+      ],
+      "metrics": {
+        "h_index": 59,
+        "works_count": 345,
+        "relevance_score": 595.9
+      }
+    },
+    {
+      "rank": 31,
+      "name": "Petros Koumoutsakos",
+      "institution": "Harvard University",
+      "country": "US",
+      "contact_email": "petros.koumoutsakos@edu",
+      "research_focus": "Physics, Computer science, Artificial intelligence, Mechanics, Mathematics",
+      "evidence": [
+        {
+          "title": "Scientific multi-agent reinforcement learning for wall-models of turbulent flows",
+          "year": 2022,
+          "url": "https://doi.org/10.1038/s41467-022-28957-7"
+        }
+      ],
+      "why_match": "Decentralized Policy Gradients aligns with your multi-agent reinforcement learning interests.",
+      "tier": "reach",
+      "linked_phd_programs_or_open_positions": [
+        {
+          "program_name": "PhD in Robotics & Engineering at Harvard University",
+          "link": "https:///search?q=phd+admissions+robotics+&+engineering"
+        }
+      ],
+      "metrics": {
+        "h_index": 76,
+        "works_count": 542,
+        "relevance_score": 547.2
+      }
+    },
+    {
+      "rank": 32,
+      "name": "David Butler",
+      "institution": "University of Exeter",
+      "country": "GB",
+      "contact_email": "david.butler@edu",
+      "research_focus": "Biology, Computer science, Environmental science, Political science, Engineering",
+      "evidence": [
+        {
+          "title": "The role of deep learning in urban water management: A critical review",
+          "year": 2022,
+          "url": "https://doi.org/10.1016/j.watres.2022.118973"
+        }
+      ],
+      "why_match": "Your work on multi-agent reinforcement learning aligns with David Butler's recent review of deep learning applications, suggesting potential synergies in urban water management.",
+      "tier": "reach",
+      "linked_phd_programs_or_open_positions": [
+        {
+          "program_name": "PhD in Robotics & Engineering at University of Exeter",
+          "link": "https:///search?q=phd+admissions+robotics+&+engineering"
+        }
+      ],
+      "metrics": {
+        "h_index": 70,
+        "works_count": 770,
+        "relevance_score": 504.0
+      }
+    },
+    {
+      "rank": 33,
+      "name": "Scott Moura",
+      "institution": "University of California, Berkeley",
+      "country": "US",
+      "contact_email": "scott.moura@edu",
+      "research_focus": "Computer science, Power (physics), Engineering, Physics, Quantum mechanics",
+      "evidence": [
+        {
+          "title": "A Deep Reinforcement Learning Framework for Fast Charging of Li-Ion Batteries",
+          "year": 2022,
+          "url": "https://doi.org/10.1109/tte.2022.3140316"
+        }
+      ],
+      "why_match": "Your work on multi-agent reinforcement learning aligns with Scott Moura's recent focus on autonomous systems and safe learning, suggesting potential synergies in your research.",
+      "tier": "target",
+      "linked_phd_programs_or_open_positions": [
+        {
+          "program_name": "PhD in Robotics & Engineering at University of California, Berkeley",
+          "link": "https:///search?q=phd+admissions+robotics+&+engineering"
+        }
+      ],
+      "metrics": {
+        "h_index": 51,
+        "works_count": 295,
+        "relevance_score": 489.6
+      }
+    },
+    {
+      "rank": 34,
+      "name": "Mohamed Cheriet",
+      "institution": "\u00c9cole de Technologie Sup\u00e9rieure",
+      "country": "CA",
+      "contact_email": "mohamed.cheriet@edu",
+      "research_focus": "Computer science, Artificial intelligence, Pattern recognition (psychology), Computer network, Ma...",
+      "evidence": [
+        {
+          "title": "Federated Deep Reinforcement Learning for Task Scheduling in Heterogeneous Autonomous Robotic System",
+          "year": 2022,
+          "url": "https://doi.org/10.1109/globecom48099.2022.10000980"
+        }
+      ],
+      "why_match": "Your work on decentralized policy gradients aligns with Mohamed Cheriet's research in federated deep reinforcement learning for autonomous systems.",
+      "tier": "reach",
+      "linked_phd_programs_or_open_positions": [
+        {
+          "program_name": "PhD in Robotics & Engineering at \u00c9cole de Technologie Sup\u00e9rieure",
+          "link": "https:///search?q=phd+admissions+robotics+&+engineering"
+        }
+      ],
+      "metrics": {
+        "h_index": 49,
+        "works_count": 710,
+        "relevance_score": 450.8
+      }
+    },
+    {
+      "rank": 35,
+      "name": "Angela P. Schoellig",
+      "institution": "University of Toronto",
+      "country": "CA",
+      "contact_email": "angela.schoellig@edu",
+      "research_focus": "Computer science, Artificial intelligence, Robot, Engineering, Physics",
+      "evidence": [
+        {
+          "title": "Safe Learning in Robotics: From Learning-Based Control to Safe Reinforcement Learning",
+          "year": 2022,
+          "url": "https://doi.org/10.1146/annurev-control-042920-020211"
+        }
+      ],
+      "why_match": "Student's thesis aligns with PI's work on Safe Learning in Robotics, particularly relevant to their recent publication on Safe Reinforcement Learning.",
+      "tier": "reach",
+      "linked_phd_programs_or_open_positions": [
+        {
+          "program_name": "PhD in Robotics & Engineering at University of Toronto",
+          "link": "https:///search?q=phd+admissions+robotics+&+engineering"
+        }
+      ],
+      "metrics": {
+        "h_index": 38,
+        "works_count": 277,
+        "relevance_score": 440.8
+      }
+    },
+    {
+      "rank": 36,
+      "name": "Andreas S. Tolias",
+      "institution": "Baylor College of Medicine",
+      "country": "US",
+      "contact_email": "andreas.tolias@edu",
+      "research_focus": "Biology, Computer science, Neuroscience, Artificial intelligence, Psychology",
+      "evidence": [
+        {
+          "title": "Three types of incremental learning",
+          "year": 2022,
+          "url": "https://doi.org/10.1038/s42256-022-00568-3"
+        }
+      ],
+      "why_match": "Decentralized Policy Gradients aligns with your multi-agent reinforcement learning interests.",
+      "tier": "reach",
+      "linked_phd_programs_or_open_positions": [
+        {
+          "program_name": "PhD in Robotics & Engineering at Baylor College of Medicine",
+          "link": "https:///search?q=phd+admissions+robotics+&+engineering"
+        }
+      ],
+      "metrics": {
+        "h_index": 62,
+        "works_count": 257,
+        "relevance_score": 440.2
+      }
+    },
+    {
+      "rank": 37,
+      "name": "Changliu Liu",
+      "institution": "Carnegie Mellon University",
+      "country": "US",
+      "contact_email": "changliu.liu@edu",
+      "research_focus": "Computer science, Robot, Artificial intelligence, Mathematics, Engineering",
+      "evidence": [
+        {
+          "title": "Learn Zero-Constraint-Violation Safe Policy in Model-Free Constrained Reinforcement Learning",
+          "year": 2024,
+          "url": "https://doi.org/10.1109/tnnls.2023.3348422"
+        },
+        {
+          "title": "State-wise Safe Reinforcement Learning: A Survey",
+          "year": 2023,
+          "url": "https://doi.org/10.24963/ijcai.2023/763"
+        }
+      ],
+      "why_match": "Your work on decentralized policy gradients aligns with my recent focus on safe multi-agent reinforcement learning.",
+      "tier": "target",
+      "linked_phd_programs_or_open_positions": [
+        {
+          "program_name": "PhD in Robotics & Engineering at Carnegie Mellon University",
+          "link": "https:///search?q=phd+admissions+robotics+&+engineering"
+        }
+      ],
+      "metrics": {
+        "h_index": 28,
+        "works_count": 282,
+        "relevance_score": 422.8
+      }
+    },
+    {
+      "rank": 38,
+      "name": "Vijay Janapa Reddi",
+      "institution": "Harvard University Press",
+      "country": "US",
+      "contact_email": "vijay.reddi@edu",
+      "research_focus": "Computer science, Artificial intelligence, Embedded system, Operating system, Engineering",
+      "evidence": [
+        {
+          "title": "Tiny Robot Learning: Challenges and Directions for Machine Learning in Resource-Constrained Robots",
+          "year": 2022,
+          "url": "https://doi.org/10.1109/aicas54282.2022.9870000"
+        }
+      ],
+      "why_match": "Student's thesis aligns with PI's work on Tiny Robot Learning, expanding multi-agent reinforcement learning.",
+      "tier": "reach",
+      "linked_phd_programs_or_open_positions": [
+        {
+          "program_name": "PhD in Robotics & Engineering at Harvard University Press",
+          "link": "https:///search?q=phd+admissions+robotics+&+engineering"
+        }
+      ],
+      "metrics": {
+        "h_index": 43,
+        "works_count": 282,
+        "relevance_score": 391.3
+      }
+    },
+    {
+      "rank": 39,
+      "name": "Stefano Di Cairano",
+      "institution": "Mitsubishi Electric (United States)",
+      "country": "US",
+      "contact_email": "stefano.cairano@edu",
+      "research_focus": "Control theory (sociology), Computer science, Control (management), Artificial intelligence, Engi...",
+      "evidence": [
+        {
+          "title": "Safe Multiagent Motion Planning Under Uncertainty for Drones Using Filtered Reinforcement Learning",
+          "year": 2024,
+          "url": "https://doi.org/10.1109/tro.2024.3387010"
+        }
+      ],
+      "why_match": "Student's thesis aligns with PI's work on Safe Multiagent Motion Planning for drones, leveraging reinforcement learning.",
+      "tier": "reach",
+      "linked_phd_programs_or_open_positions": [
+        {
+          "program_name": "PhD in Robotics & Engineering at Mitsubishi Electric (United States)",
+          "link": "https:///search?q=phd+admissions+robotics+&+engineering"
+        }
+      ],
+      "metrics": {
+        "h_index": 40,
+        "works_count": 337,
+        "relevance_score": 376.0
+      }
+    },
+    {
+      "rank": 40,
+      "name": "Dongda Zhang",
+      "institution": "University of Manchester",
+      "country": "GB",
+      "contact_email": "dongda.zhang@edu",
+      "research_focus": "Biology, Computer science, Process (computing), Artificial intelligence, Engineering",
+      "evidence": [
+        {
+          "title": "Safe Chance Constrained Reinforcement Learning for Batch Process Optimization and Control",
+          "year": 2022,
+          "url": "https://doi.org/10.1016/b978-0-323-95879-0.50174-0"
+        }
+      ],
+      "why_match": "Student's thesis aligns with PI's Safe Chance Constrained Reinforcement Learning, both focusing on safe and constrained reinforcement learning.",
+      "tier": "reach",
+      "linked_phd_programs_or_open_positions": [
+        {
+          "program_name": "PhD in Robotics & Engineering at University of Manchester",
+          "link": "https:///search?q=phd+admissions+robotics+&+engineering"
+        }
+      ],
+      "metrics": {
+        "h_index": 35,
+        "works_count": 215,
+        "relevance_score": 357.0
+      }
+    },
+    {
+      "rank": 41,
+      "name": "Wotao Yin",
+      "institution": "Alibaba Group (United States)",
+      "country": "US",
+      "contact_email": "wotao.yin@edu",
+      "research_focus": "Mathematics, Computer science, Artificial intelligence, Algorithm, Mathematical optimization",
+      "evidence": [
+        {
+          "title": "Real-Time Sequential Security-Constrained Optimal Power Flow: A Hybrid Knowledge-Data-Driven Reinforcement Learning Approach",
+          "year": 2023,
+          "url": "https://doi.org/10.1109/tpwrs.2023.3262843"
+        }
+      ],
+      "why_match": "Your work on decentralized policy gradients aligns with PI's real-time security-constrained optimization, expanding your multi-agent learning scope.",
+      "tier": "reach",
+      "linked_phd_programs_or_open_positions": [
+        {
+          "program_name": "PhD in Robotics & Engineering at Alibaba Group (United States)",
+          "link": "https:///search?q=phd+admissions+robotics+&+engineering"
+        }
+      ],
+      "metrics": {
+        "h_index": 73,
+        "works_count": 380,
+        "relevance_score": 343.1
+      }
+    },
+    {
+      "rank": 42,
+      "name": "Lyudmila Mihaylova",
+      "institution": "University of Sheffield",
+      "country": "GB",
+      "contact_email": "lyudmila.mihaylova@edu",
+      "research_focus": "Computer science, Artificial intelligence, Algorithm, Mathematics, Physics",
+      "evidence": [
+        {
+          "title": "A deep learning-enhanced Digital Twin framework for improving safety and reliability in human\u2013robot collaborative manufacturing",
+          "year": 2023,
+          "url": "https://doi.org/10.1016/j.rcim.2023.102608"
+        }
+      ],
+      "why_match": "Your work on decentralized policy gradients aligns with my Digital Twin framework for safe manufacturing.",
+      "tier": "reach",
+      "linked_phd_programs_or_open_positions": [
+        {
+          "program_name": "PhD in Robotics & Engineering at University of Sheffield",
+          "link": "https:///search?q=phd+admissions+robotics+&+engineering"
+        }
+      ],
+      "metrics": {
+        "h_index": 41,
+        "works_count": 436,
+        "relevance_score": 323.9
+      }
+    },
+    {
+      "rank": 43,
+      "name": "Xuan Di",
+      "institution": "Columbia University",
+      "country": "US",
+      "contact_email": "xuan.di@edu",
+      "research_focus": "Computer science, Artificial intelligence, Machine learning, Mathematics, Engineering",
+      "evidence": [
+        {
+          "title": "Multi-agent reinforcement learning for Markov routing games: A new modeling paradigm for dynamic traffic assignment",
+          "year": 2022,
+          "url": "https://doi.org/10.1016/j.trc.2022.103560"
+        }
+      ],
+      "why_match": "Your thesis aligns with Xuan Di's work on Markov routing games, expanding the scope of multi-agent reinforcement learning.",
+      "tier": "reach",
+      "linked_phd_programs_or_open_positions": [
+        {
+          "program_name": "PhD in Robotics & Engineering at Columbia University",
+          "link": "https:///search?q=phd+admissions+robotics+&+engineering"
+        }
+      ],
+      "metrics": {
+        "h_index": 34,
+        "works_count": 158,
+        "relevance_score": 309.4
+      }
+    },
+    {
+      "rank": 44,
+      "name": "Haibo He",
+      "institution": "University of Rhode Island",
+      "country": "US",
+      "contact_email": "haibo.he@edu",
+      "research_focus": "Computer science, Artificial intelligence, Mathematics, Physics, Quantum mechanics",
+      "evidence": [
+        {
+          "title": "Learning to Operate Distribution Networks With Safe Deep Reinforcement Learning",
+          "year": 2022,
+          "url": "https://doi.org/10.1109/tsg.2022.3142961"
+        }
+      ],
+      "why_match": "Your work on decentralized policy gradients aligns with Haibo He's research in safe deep reinforcement learning for distribution networks.",
+      "tier": "reach",
+      "linked_phd_programs_or_open_positions": [
+        {
+          "program_name": "PhD in Robotics & Engineering at University of Rhode Island",
+          "link": "https:///search?q=phd+admissions+robotics+&+engineering"
+        }
+      ],
+      "metrics": {
+        "h_index": 79,
+        "works_count": 430,
+        "relevance_score": 300.2
+      }
+    },
+    {
+      "rank": 45,
+      "name": "Nanpeng Yu",
+      "institution": "University of California, Riverside",
+      "country": "US",
+      "contact_email": "nanpeng.yu@edu",
+      "research_focus": "Computer science, Artificial intelligence, Mathematics, Physics, Engineering",
+      "evidence": [
+        {
+          "title": "Multi-Agent Deep Reinforcement Learning for Voltage Control With Coordinated Active and Reactive Power Optimization",
+          "year": 2022,
+          "url": "https://doi.org/10.1109/tsg.2022.3185975"
+        }
+      ],
+      "why_match": "Student's thesis aligns with PI's work on multi-agent reinforcement learning for power control, expanding the scope to autonomous drone swarms.",
+      "tier": "reach",
+      "linked_phd_programs_or_open_positions": [
+        {
+          "program_name": "PhD in Robotics & Engineering at University of California, Riverside",
+          "link": "https:///search?q=phd+admissions+robotics+&+engineering"
+        }
+      ],
+      "metrics": {
+        "h_index": 35,
+        "works_count": 237,
+        "relevance_score": 294.0
+      }
+    },
+    {
+      "rank": 46,
+      "name": "Malcolm McCulloch",
+      "institution": "University of Oxford",
+      "country": "GB",
+      "contact_email": "malcolm.mcculloch@edu",
+      "research_focus": "Computer science, Physics, Engineering, Electrical engineering, Quantum mechanics",
+      "evidence": [
+        {
+          "title": "Scalable multi-agent reinforcement learning for distributed control of residential energy flexibility",
+          "year": 2022,
+          "url": "https://doi.org/10.1016/j.apenergy.2022.118825"
+        }
+      ],
+      "why_match": "Your thesis aligns with PI's scalable multi-agent reinforcement learning for distributed control, expanding your research scope.",
+      "tier": "reach",
+      "linked_phd_programs_or_open_positions": [
+        {
+          "program_name": "PhD in Robotics & Engineering at University of Oxford",
+          "link": "https:///search?q=phd+admissions+robotics+&+engineering"
+        }
+      ],
+      "metrics": {
+        "h_index": 46,
+        "works_count": 277,
+        "relevance_score": 276.0
+      }
+    },
+    {
+      "rank": 47,
+      "name": "Luxi Zhang",
+      "institution": "Brandeis University",
+      "country": "US",
+      "contact_email": "luxi.zhang@edu",
+      "research_focus": "Chemistry, Medicine, Computer science, Biology, Engineering",
+      "evidence": [
+        {
+          "title": "A multi-agent reinforcement learning method for distribution system restoration considering dynamic network reconfiguration",
+          "year": 2024,
+          "url": "https://doi.org/10.1016/j.apenergy.2024.123625"
+        }
+      ],
+      "why_match": "Your work on multi-agent reinforcement learning aligns with Luxi Zhang's method for distribution system restoration, suggesting potential synergies in network optimization.",
+      "tier": "target",
+      "linked_phd_programs_or_open_positions": [
+        {
+          "program_name": "PhD in Robotics & Engineering at Brandeis University",
+          "link": "https:///search?q=phd+admissions+robotics+&+engineering"
+        }
+      ],
+      "metrics": {
+        "h_index": 26,
+        "works_count": 175,
+        "relevance_score": 275.6
+      }
+    },
+    {
+      "rank": 48,
+      "name": "Naima Kaabouch",
+      "institution": "University of North Dakota",
+      "country": "US",
+      "contact_email": "naima.kaabouch@edu",
+      "research_focus": "Computer science, Artificial intelligence, Engineering, Physics, Telecommunications",
+      "evidence": [
+        {
+          "title": "Deep learning: systematic review, models, challenges, and research directions",
+          "year": 2023,
+          "url": "https://doi.org/10.1007/s00521-023-08957-4"
+        }
+      ],
+      "why_match": "Your publication on deep learning challenges aligns with my interest in multi-agent reinforcement learning for autonomous systems.",
+      "tier": "reach",
+      "linked_phd_programs_or_open_positions": [
+        {
+          "program_name": "PhD in Robotics & Engineering at University of North Dakota",
+          "link": "https:///search?q=phd+admissions+robotics+&+engineering"
+        }
+      ],
+      "metrics": {
+        "h_index": 37,
+        "works_count": 264,
+        "relevance_score": 262.7
+      }
+    },
+    {
+      "rank": 49,
+      "name": "Martin Dallimer",
+      "institution": "University of Leeds",
+      "country": "GB",
+      "contact_email": "martin.dallimer@edu",
+      "research_focus": "Biology, Ecology, Geography, Economics, Environmental resource management",
+      "evidence": [
+        {
+          "title": "Meeting sustainable development goals via robotics and autonomous systems",
+          "year": 2022,
+          "url": "https://doi.org/10.1038/s41467-022-31150-5"
+        }
+      ],
+      "why_match": "Martin Dallimer's work on sustainable development goals aligns with the student\u2019s interest in autonomous systems and multi-agent reinforcement learning for safe navigation.",
+      "tier": "reach",
+      "linked_phd_programs_or_open_positions": [
+        {
+          "program_name": "PhD in Robotics & Engineering at University of Leeds",
+          "link": "https:///search?q=phd+admissions+robotics+&+engineering"
+        }
+      ],
+      "metrics": {
+        "h_index": 45,
+        "works_count": 187,
+        "relevance_score": 252.0
+      }
+    },
+    {
+      "rank": 50,
+      "name": "Sheila A. McIlraith",
+      "institution": "University of Toronto",
+      "country": "CA",
+      "contact_email": "sheila.mcilraith@edu",
+      "research_focus": "Computer science, Artificial intelligence, Programming language, Theoretical computer science, Ma...",
+      "evidence": [
+        {
+          "title": "Reward Machines: Exploiting Reward Function Structure in Reinforcement Learning",
+          "year": 2022,
+          "url": "https://doi.org/10.1613/jair.1.12440"
+        }
+      ],
+      "why_match": "Your work on decentralized policy gradients aligns with Sheila McIlraith's research on reward function structure in reinforcement learning.",
+      "tier": "reach",
+      "linked_phd_programs_or_open_positions": [
+        {
+          "program_name": "PhD in Robotics & Engineering at University of Toronto",
+          "link": "https:///search?q=phd+admissions+robotics+&+engineering"
+        }
+      ],
+      "metrics": {
+        "h_index": 51,
+        "works_count": 245,
+        "relevance_score": 239.7
+      }
+    },
+    {
+      "rank": 51,
+      "name": "Tanya Berger\u2010Wolf",
+      "institution": "The Ohio State University",
+      "country": "US",
+      "contact_email": "tanya.bergerwolf@edu",
+      "research_focus": "Biology, Computer science, Artificial intelligence, Mathematics, Machine learning",
+      "evidence": [
+        {
+          "title": "Perspectives in machine learning for wildlife conservation",
+          "year": 2022,
+          "url": "https://doi.org/10.1038/s41467-022-27980-y"
+        }
+      ],
+      "why_match": "Your work on decentralized policy gradients aligns with Tanya Berger-Wolf's research in wildlife conservation, suggesting potential applications in autonomous systems.",
+      "tier": "target",
+      "linked_phd_programs_or_open_positions": [
+        {
+          "program_name": "PhD in Robotics & Engineering at The Ohio State University",
+          "link": "https:///search?q=phd+admissions+robotics+&+engineering"
+        }
+      ],
+      "metrics": {
+        "h_index": 34,
+        "works_count": 210,
+        "relevance_score": 234.6
+      }
+    },
+    {
+      "rank": 52,
+      "name": "Barry Lennox",
+      "institution": "University of Manchester",
+      "country": "GB",
+      "contact_email": "barry.lennox@edu",
+      "research_focus": "Computer science, Robot, Artificial intelligence, Engineering, Physics",
+      "evidence": [
+        {
+          "title": "Design and Experimental Validation of Deep Reinforcement Learning-Based Fast Trajectory Planning and Control for Mobile Robot in Unknown Environment",
+          "year": 2022,
+          "url": "https://doi.org/10.1109/tnnls.2022.3209154"
+        }
+      ],
+      "why_match": "Your work on safe multi-agent navigation aligns with my recent research on deep reinforcement learning for mobile robots in unknown environments.",
+      "tier": "reach",
+      "linked_phd_programs_or_open_positions": [
+        {
+          "program_name": "PhD in Robotics & Engineering at University of Manchester",
+          "link": "https:///search?q=phd+admissions+robotics+&+engineering"
+        }
+      ],
+      "metrics": {
+        "h_index": 38,
+        "works_count": 301,
+        "relevance_score": 212.8
+      }
+    }
+  ]
+}

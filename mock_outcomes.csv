@@ -1,0 +1,3 @@
+student_id, supervisor_id, institution, area, sent_at, outcome
+std_106419, A5001226970, Stanford University, Robotics, 2026-05-01, ADMIT
+std_106419, A5056145687, Mila - Quebec Artificial Intelligence Institute, Multi-Agent RL, 2026-05-01, WRONG_PERSON
